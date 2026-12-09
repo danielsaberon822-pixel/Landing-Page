@@ -25,7 +25,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: landing page/index.html
+          path: https://github.com/danielsaberon822-pixel/Landing-Page/tree/main/landing%20page
 
       - name: Deploy to GitHub Pages
         id: deployment
