@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My professional portfolio">
+    <title>My Portfolio | Professional Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">PORTFOLIO.</a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-bg" id="heroBg" aria-hidden="true">
+                <div class="hero-slide active" style="background-image:url('images/dsdsa.jpg')"></div>
+                <div class="hero-slide" style="background-image:url('images/istockphoto-2212652208-612x612.jpg')"></div>
+                <div class="hero-slide" style="background-image:url('images/dfdsfsafdsa.jpg')"></div>
+            </div>
+
+            <button class="hero-arrow prev" id="heroPrev" aria-label="Previous background">&#10094;</button>
+            <button class="hero-arrow next" id="heroNext" aria-label="Next background">&#10095;</button>
+            <div class="hero-dots" id="heroDots"></div>
+
+            <div class="hero-content">
+                <p class="subtitle">HELLO, I'M</p>
+                <h1>Daniel S. Saberon</h1>
+                <h2>Software Developer</h2>
+                <p class="description">
+                    I am a dedicated professional passionate about
+                    creating meaningful work, solving problems,
+                    and continuously learning new skills.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-white">Contact Me</a>
+                    <a href="#about" class="btn btn-outline">Explore More</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-placeholder"><img src="images/imge4345.jpg"></div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <p class="section-label">GET TO KNOW ME</p>
+            <h2>About Me<span>.</span></h2>
+            <p class="about-text">
+                I am a motivated and detail-oriented individual
+                with experience in my field. I enjoy collaborating
+                with others, taking on challenges, and delivering
+                quality results. My goal is to grow professionally
+                while contributing value to every organization
+                I work with.
+            </p>
+        </section>
+
+        <section id="skills" class="section dark-section">
+            <p class="section-label">WHAT I BRING</p>
+            <h2>My Skills<span>.</span></h2>
+
+            <div class="skills-grid">
+                <div class="skill-card">Java and Python </div>
+                <div class="skill-card">Web & Framework Development</div>
+                <div class="skill-card">Database Management</div>
+                <div class="skill-card">Version Control</div>
+                <div class="skill-card">Testing and Debugging</div>
+                <div class="skill-card">Communication</div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <p class="section-label">MY WORK</p>
+            <h2>Featured Projects<span>.</span></h2>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <span>01 / PROJECT</span>
+                    <h3>Full-Stack E-Commerce Platform with Admin Analytics</h3>
+                    <p>A complete online storefront and inventory dashboard that
+                        handles secure user authentication, product filtering,
+                        and live payment processing. It demonstrates your ability
+                        to manage relational databases, integrate third-party
+                        payment webhooks like Stripe, and protect sensitive
+                        routes with role-based access control.</p>
+                </article>
+
+                <article class="project-card">
+                    <span>02 / PROJECT</span>
+                    <h3>AI-Powered Document Assistant</h3>
+                    <p>An intelligent knowledge-base tool that lets users upload
+                        PDFs or notes and ask natural-language questions to get
+                        cited, accurate answers. By implementing Retrieval-
+                        Augmented Generation (RAG) with vector embeddings,
+                        you prove you can integrate large language models as
+                        practical engineering building blocks rather than simple
+                        chat wrappers.</p>
+                </article>
+
+                <article class="project-card">
+                    <span>03 / PROJECT</span>
+                    <h3> Real-Time Collaborative Workspace</h3>
+                    <p>A multi-user task board or live document editor where
+                        team members see updates, cursor movements, and
+                        notifications instantaneously. Building bidirectional
+                        communication highlights your understanding of
+                        concurrency, caching, and low-latency data
+                        synchronization.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <p class="section-label">LET'S CONNECT</p>
+            <h2>Let's Work Together<span>.</span></h2>
+            <p>Have an opportunity or want to connect? Feel free to reach out.</p>
+            <a href="danielsaberon822@gmail.com"
+                class="btn btn-white">Email Me</a>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
